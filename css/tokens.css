@@ -1,0 +1,81 @@
+/* =========================================================
+   ÉTERNEL — Design Tokens (Figma 변수/스타일에서 추출)
+   ========================================================= */
+:root {
+  /* Base */
+  --base-white: #ffffff;
+  --bg-canvas: #f4f1ea;          /* 라이트 배경 (bg/canvas, theme/bg) */
+  --line-card: #b6cad5;          /* 카드 테두리 (line/card) */
+  --line-on-dark: #8297a7;       /* 다크 구분선 (line/on-dark) */
+
+  /* Scent colors (향 고유 띠 색) */
+  --scent-blue-eternity: #091a28;
+  --scent-silent-forest: #14251d;
+  --scent-golden-hour: #392a1b;
+  --scent-nocturnal-rose: #301820;
+  --scent-white-silence: #39454f;
+
+  /* Time-of-day backgrounds (스토리 화면) */
+  --time-dawn: #445f7f;
+  --time-day: #0b416e;
+  --time-night: #091a28;
+
+  /* Accent */
+  --glow: rgba(165, 216, 255, 0.6);
+  --particle: #b6dfff;
+  --pagination: #033966;
+
+  /* Typography — Noto Serif KR, line-height 100%(normal) */
+  --font-serif: "Noto Serif KR", "Nanum Myeongjo", serif;
+  --font-status: "Helvetica Neue", Arial, sans-serif;
+  --fs-display: 32px;   /* 1 Display 32 · SemiBold */
+  --fs-title: 20px;     /* 2 Title 20 · Medium */
+  --fs-18: 18px;        /* 기타/18 Regular */
+  --fs-body: 14px;      /* 3 Body 14 · Regular/Medium */
+  --fs-12: 12px;        /* 기타/12 Medium */
+  --fs-caption: 10px;   /* 4 Caption 10 · Regular/Light */
+
+  /* Radius */
+  --r-pill: 999px;
+  --r-btn: 26px;
+  --r-option: 12px;
+  --r-input: 10px;
+  --r-thumb: 8px;
+
+  /* Layout */
+  --frame-w: 402px;
+  --gutter: 24px;
+  --header-h: 90px;
+}
+
+/* ---------- Theme: Light (컬렉션 · 장바구니 · 퀴즈 · 결제) ---------- */
+.theme-light {
+  --t-bg: var(--bg-canvas);
+  --t-text-strong: #000000;
+  --t-text: #000000;
+  --t-text-muted: rgba(0, 0, 0, 0.7);
+  --t-text-subtle: #706f6f;
+  --t-line: #d9d1c3;
+  --t-icon: #000000;
+  --t-selected: rgba(0, 0, 0, 0.04);
+  --t-button-bg: #15120f;
+  --t-button-text: #ffffff;
+  --t-header-bg: rgba(244, 241, 234, 0.85);
+  --t-status-bg: var(--bg-canvas);
+}
+
+/* ---------- Theme: Dark (상세 · 스토리 · 결과) ---------- */
+.theme-dark {
+  --t-bg: var(--scent, var(--scent-blue-eternity));
+  --t-text-strong: #ffffff;
+  --t-text: #f0f2f4;
+  --t-text-muted: rgba(255, 255, 255, 0.7);
+  --t-text-subtle: #cac4c4;
+  --t-line: var(--line-on-dark);
+  --t-icon: #ffffff;
+  --t-selected: rgba(255, 255, 255, 0.08);
+  --t-button-bg: #ffffff;
+  --t-button-text: var(--scent, var(--scent-blue-eternity));
+  --t-header-bg: rgba(9, 28, 40, 0.5);
+  --t-status-bg: #ffffff;
+}
